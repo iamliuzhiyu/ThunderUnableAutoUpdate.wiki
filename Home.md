@@ -1,1 +1,1 @@
-Welcome to the ThunderUnableAutoUpdate wiki!
+# 信息主页
