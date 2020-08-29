@@ -1,1 +1,1 @@
-想要加入我的开发团队？[点击此处](mailto:liuzhiyu.sh@outlook.com)通过邮件与我联系！
+Copyleft 2020 iamliuzhiyu
