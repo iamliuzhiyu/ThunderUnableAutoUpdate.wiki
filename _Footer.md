@@ -1,1 +1,1 @@
-Copyleft 2020 iamliuzhiyu
+如果您希望与我共同开发，可以[点击此处](mailto:liuzhiyu.sh@outlook.com)通过邮件联系我
